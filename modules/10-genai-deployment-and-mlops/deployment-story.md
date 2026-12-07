@@ -11,7 +11,7 @@ Code used:
 | https://github.com/rejusam/penguin-api-demo | The same API in its own repo, with CI that tests it and publishes the image |
 | `aws-lambda/` | The same box deployed to AWS Lambda; deploy and tear-down steps |
 | `notebooks/call-the-penguin-api.ipynb` | Students call the live API from a notebook |
-| `notebooks/deployment-simple.ipynb` | The notebook version: pipeline, save, API, tests, Docker, Streamlit, drift |
+| `notebooks/deployment.ipynb` | The notebook version: pipeline, save, API, Docker, sharing the image on Docker Hub |
 
 ---
 
